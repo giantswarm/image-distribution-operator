@@ -10,8 +10,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.6
 	github.com/giantswarm/releases/sdk v0.13.0
 	github.com/johannesboyne/gofakes3 v1.4.0
-	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 	github.com/stretchr/testify v1.12.1
 	github.com/vmware/go-vcloud-director/v3 v3.1.2
 	github.com/vmware/govmomi v0.56.2
